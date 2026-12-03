@@ -16,8 +16,3 @@
 ```bash
 python -m pip install -r requirements.txt
 ```
-
-## Запуск проекту
-```bash
-python -m labs.lab04.main --cve CVE-2099-10001 --input labs/lab04/data/nvd_sample.json
-```
